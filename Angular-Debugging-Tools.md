@@ -67,9 +67,11 @@ c. It would be nice in the elements panel, if clicking on a node scrolled the sc
 d. It would be nice if, in addition to the console, there was a panel that behaved more like an editor instead of a command prompt. It may seem trivial but it would be very helpful when writing multi-line functions.
 
 ## Summary
-This evaluation finds that there are no known disadvantages for Angular DevTools compared to Chrome DevTools and Augury has become out of support and we conclude that Angular DevTools is the better debugger amongst them.
+This evaluation conclude that Angular DevTools is the best debugger amongst them due to the justification below
+a. There are no known disadvantages for Angular DevTools compared to Chrome DevTools such as the learning curve and usability.
 
-sample summary (key points of your research) i.e not too general, what matters to you, table summary, etc
-https://www.angularminds.com/blog/article/comparison-between-angular-11-vs-angular-12.html
-https://www.codeinwp.com/blog/angular-vs-vue-vs-react/
-https://www.sitepoint.com/react-vs-angular/
+b. Augury has become out of support.
+
+c. Angular DevTools has more features compared to Chrome DevTools 
+
+
