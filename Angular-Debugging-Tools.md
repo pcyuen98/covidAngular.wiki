@@ -19,7 +19,9 @@ You can use Angular DevTools to understand the structure of your application and
 
 ### Advantages
 • Angular DevTools allows Angular developers to preview the structure of their application
+
 • providing insights into the application using debugging APIs provided by the framework itself. Developers can easily drill down in any of those and improve the performance of applications as needed 
+
 • Another major feature which is different from Augury is the ability to profile your Angular applications.
 
 ### Disadvantages
