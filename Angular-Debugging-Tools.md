@@ -33,29 +33,27 @@ Chrome DevTools is a set of web developer tools built directly into the Google C
 [More info](https://www.trustradius.com/products/chrome-devtools/reviews?qs=pros-and-cons)
 
 ### Advantages
-• DevTools allows you to view and change/manipulate the DOM
-
-• change a page's styles (CSS) in a preview environment
-
-• work with JavaScript by allowing you to debug, view messages and run JavaScript code in the console
-• While designing or editing a webpage Chrome DevTools lets you easily make changes to your HTML/CSS and immediately show the result in your Chrome browser. 
-• In the console, Chrome DevTools, shows errors inside your page.
-• Inspect front-end code. 
-• Find and debug issues. 
-• Apply changes in the browser for testing.
-• Test various network situations (e.g. low/no internet connection).
-• Improved screenshot support.
-• Quicker access to common testing settings (e.g. disabling JavaScript).
-• Improved CSS tools.
+a. DevTools allows you to view and change/manipulate the DOM
+b. change a page's styles (CSS) in a preview environment
+c. work with JavaScript by allowing you to debug, view messages and run JavaScript code in the console
+d. While designing or editing a webpage Chrome DevTools lets you easily make changes to your HTML/CSS and immediately show the result in your Chrome browser. 
+e. In the console, Chrome DevTools, shows errors inside your page.
+f. Inspect front-end code. 
+g. Find and debug issues. 
+h. Apply changes in the browser for testing.
+i. Test various network situations (e.g. low/no internet connection).
+j. Improved screenshot support.
+k. Quicker access to common testing settings (e.g. disabling JavaScript).
+l. Improved CSS tools.
 
 ### Disadvantages
-• There are many functions and this might be hard for starters.
-• User interface could be improved
-• It would be nice in the elements panel, if clicking on a node scrolled the screen to that node. On some large pages its easy to get lost in the code and not know where the element you're inspecting resides on the screen.
-• It would be nice if, in addition to the console, there was a panel that behaved more like an editor instead of a command prompt. It may seem trivial but it would be very helpful when writing multi-line functions.
+a. There are many functions and this might be hard for starters.
+b. User interface could be improved
+c. It would be nice in the elements panel, if clicking on a node scrolled the screen to that node. On some large pages its easy to get lost in the code and not know where the element you're inspecting resides on the screen.
+d. It would be nice if, in addition to the console, there was a panel that behaved more like an editor instead of a command prompt. It may seem trivial but it would be very helpful when writing multi-line functions.
 
 ## Summary
-This evaluation finds that Angular DevTools provides more features than Chrome DevTools and is preferred than Chrome DevTools
+This evaluation finds that there are no known disadvantages for Angular DevTools compared to Chrome DevTools and Augury has become out of support and we conclude that Angular DevTools is the better debugger amongst them.
 
 sample summary (key points of your research) i.e not too general, what matters to you, table summary, etc
 https://www.angularminds.com/blog/article/comparison-between-angular-11-vs-angular-12.html
