@@ -55,7 +55,7 @@ Chrome DevTools is a set of web developer tools built directly into the Google C
 ## Summary
 This evaluation finds that Angular DevTools provides more features than Chrome DevTools and is preferred than Chrome DevTools
 
-sample summary (key points of your research)
+sample summary (key points of your research) i.e not too general, what matters to you, table summary, etc
 https://www.angularminds.com/blog/article/comparison-between-angular-11-vs-angular-12.html
 https://www.codeinwp.com/blog/angular-vs-vue-vs-react/
 https://www.sitepoint.com/react-vs-angular/
