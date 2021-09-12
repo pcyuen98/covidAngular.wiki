@@ -32,7 +32,9 @@ Chrome DevTools is a set of web developer tools built directly into the Google C
 
 ### Advantages
 • DevTools allows you to view and change/manipulate the DOM
+
 • change a page's styles (CSS) in a preview environment
+
 • work with JavaScript by allowing you to debug, view messages and run JavaScript code in the console
 • While designing or editing a webpage Chrome DevTools lets you easily make changes to your HTML/CSS and immediately show the result in your Chrome browser. 
 • In the console, Chrome DevTools, shows errors inside your page.
